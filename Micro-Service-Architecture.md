@@ -24,7 +24,7 @@ IV. Service Discovery and Documentation
 
 V. Event Sourcing
 * Cross business domain business capabilities should be designed as an aggregate of decomposed services.
-* Every participating service should update only a single aggregate.
+* Every participating service should update only single aggregate.
 * Event Queues can be used for maintaining transactional integrity between aggregates and services.
 
 VI. Quality of Service
@@ -38,24 +38,25 @@ VII. Security
 * Allow the container level automated scanning.
 
 VIII. Fault tolerance
-* Single service failure would not bring down the entire application
-* Both service provides and consumers should have a way of handling the unavailability of a service.
+* Single service failure must not bring down the entire application
+* Both service provides and consumers should have a way of handling unavailability of services.
 
 IX. Service Monitoring and Failure triage
 * Tool based service monitoring for availability and performance.
 * Ability to detect failures based scenarios defined at quality of service level and application defined levels
 
 X. Service call traceability
-* Ability to trace the data objects and service calls through the lifecycle of the transaction.
+* Ability to trace the data objects and services through the lifecycle of the transaction or a business process execution.
 * Maintain uniform data model definition for new services to make tracing easier.
 
 XI. Central logging and Analytics
-* Have service level minimum log format so that tool based analysis is possible
-* Allow service owners to analyze logs using visualization and queries in an "on demand" model using a tool.
+* Have a service level minimum log format so that a tool based analysis is possible.
+* Allow service owners to analyze logs using tool based visualization and queries
+* Ability to create dynamic queries and visualizations on the fly. 
 
 XII. Micro Service Cluster
-* Depending on business process and critically, multiple services can be grouped as a cluster to reduce deployment complexity.
-* Each cluster of services can have different level of scaling and fault tolerance level depending on the criticality.
+* Multiple services based on criticality can be grouped as a cluster to reduce deployment complexity.
+* Each cluster can have different level of scaling and fault tolerance levels depending on the criticality.
 
 # The Twelve Factors for Micro Service Deployment
 
