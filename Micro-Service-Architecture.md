@@ -98,8 +98,13 @@ VIII. Concurrency - Scale out via the process model
 * Avoid singleton processes, each process type should allow configurable concurrent threads 
 
 IX. Disposability - Maximize robustness with fast startup and graceful shutdown
+* If a service is discoverable, it should service request. There should not be any lag in initial loading and caching etc.
+* Service deployment should be planned in such a way that service is discoverable only after it is ready to serve. 
+* Service should be self recoverable. A service crash recovery should never involve data clean up, file clean up etc.
 
 X. Dev/prod parity - Keep development, staging, and production as similar as possible
+* Keep the development and test environments as similar as possible to production for faster issue resolution.
+* It is applicable to all 
 
 XI. Logs - Treat logs as event streams
 
