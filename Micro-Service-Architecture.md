@@ -18,6 +18,7 @@ III. Services must be autonomous
 
 IV. Service Discovery and Documentation
 * Use a service registry for registering and querying service instances.
+* Use a API gateway for routing the services.
 * Use a service discovery method to discover the service one would like to consume.
 * Service endpoints should not be hardcoded in the applications, it would limit the failover or scale up.
 
@@ -52,7 +53,9 @@ XI. Central logging and Analytics
 * Have service level minimum log format so that tool based analysis is possible
 * Allow service owners to analyze logs using visualization and queries in an "on demand" model using a tool.
 
-XII. 
+XII. Micro Service Cluster
+* Depending on business process and critically, multiple services can be grouped as a cluster to reduce deployment complexity.
+* Each cluster of services can have different level of scaling and fault tolerance level depending on the criticality.
 
 # The Twelve Factors for Micro Service Deployment
 
