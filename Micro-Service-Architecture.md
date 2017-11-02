@@ -108,7 +108,7 @@ X. Dev/prod parity - Keep development, staging, and production as similar as pos
 
 XI. Logs - Treat logs as event streams
 * Logs will be written to the same output stream across environments at first level. Be it console, file or DB
-* Logs can be routed and aggregated to a central processing and archival destination/s.
+* Logs can be routed and aggregated to a central processing and archival destination/s from the first level output stream.
 
 XII. Admin processes - Run admin/management tasks as one-off processes
 * Administrative tasks (log clean up, data cleanup, thread dumps, enable debug, etc) should have a codebase.
