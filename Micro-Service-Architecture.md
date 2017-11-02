@@ -22,7 +22,7 @@ IV. Service Discovery and Documentation
 * Use a service discovery method to discover the service one would like to consume.
 * Service endpoints should not be hardcoded in the applications, it would limit the failover or scale up.
 
-V. Event Sourcing
+V. Event Streaming and Sourcing
 * Cross business domain business capabilities should be designed as an aggregate of decomposed services.
 * Every participating service should update only single aggregate.
 * Event Queues can be used for maintaining transactional integrity between aggregates and services.
