@@ -49,10 +49,12 @@ X. Service call traceability
 * Maintain uniform data model definition for new services to make tracing easier.
 
 XI. Central logging and Analytics
+* Have service level minimum log format so that tool based analysis is possible
+* Allow service owners to analyze logs using visualization and queries in an "on demand" model using a tool.
 
-XII.
+XII. 
 
-# The Twelve Factors
+# The Twelve Factors for Micro Service Deployment
 
 I. Codebase
 * One codebase tracked in revision control, many deploys
