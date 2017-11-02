@@ -103,9 +103,14 @@ IX. Disposability - Maximize robustness with fast startup and graceful shutdown
 * Service should be self recoverable. A service crash recovery should never involve data clean up, file clean up etc.
 
 X. Dev/prod parity - Keep development, staging, and production as similar as possible
-* Keep the development and test environments as similar as possible to production for faster issue resolution.
-* It is applicable to all 
+* Keep development and test environments as similar as possible to production.
+* It is applicable to dependant software setup as well, with same versions.
 
 XI. Logs - Treat logs as event streams
+* Logs will be written to the same output stream across environments at first level. Be it console, file or DB
+* Logs can be routed and aggregated to a central processing and archival destination/s.
 
 XII. Admin processes - Run admin/management tasks as one-off processes
+* Administrative tasks (log clean up, data cleanup, thread dumps, enable debug, etc) should have a codebase.
+* Admin tasks must be executed from the same environment as the application running. 
+* Admin code must ship with application code to avoid synchronization issues.
