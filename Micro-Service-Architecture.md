@@ -60,38 +60,47 @@ XII. Micro Service Cluster
 
 # The Twelve Factors for Micro Service Deployment
 
-I. Codebase
-* One codebase tracked in revision control, many deploys
+I. Codebase - One codebase tracked in revision control, many deploys
+* All of the application code lives in one repository. Do not store code in multiple repositories.
+* Ability to deploy multiple versions application/services from same repository.
 
-II. Dependencies
-* Explicitly declare and isolate dependencies
+II. Dependencies - Explicitly declare and isolate dependencies
+* All dependant packages required are defined explicitly.
+* Never expect dependencies (packages, DBs, services, etc) are available locally. 
 
-III. Config
-* Store config in the environment
+III. Config - Store config in the environment
+* Separate config from code. Config values varies substantially across deploys, code does not.
+* Code should rely on same config variable across environments, but values differ depending on environment. 
+* Environment (DEV/UAT/PROD) specific config for services are stored in environment variables.
 
-IV. Backing services
-* Treat backing services as attached resources
+IV. Backing services - Treat backing services as attached resources
+* App makes no distinction between local and third party services. 
+* Never use 'localhost' for service definitions, always use network identifiable names.
 
-V. Build, release, run
-* Strictly separate build and run stages
+V. Build, release, run - Strictly separate build and run stages
+* A release activity include a build(compile source code), bundle (Package binaries and configs), and deployment.  
+* Every release should always have a unique release ID, and it should be traceable to a deployment distribution. 
+* Ability to roll back to a previous release, including the DB changes.
+* Never allow code change once the codebase leave the source control for build.
 
-VI. Processes
-* Execute the app as one or more stateless processes
+VI. Processes - Execute the app as one or more stateless processes
+* Processes are should run in a stateless and share-nothing model.
+* There should not be any dynamic compiling of any code base, it will violate share-nothing model.
+* Application code should never rely on "sticky sessions" for sharing data across different execution cycle.
 
-VII. Port binding
-* Export services via port binding
+VII. Port binding - Export services via port binding
+* Service is accessible via simple URL, bound to a specific port and IP address.
+* You may create different front end URLs for the service with different routing rules for different use cases. 
 
-VIII. Concurrency
-* Scale out via the process model
+VIII. Concurrency - Scale out via the process model
+* Services to handle diverse workloads by assigning each type of work to a process type [web, job, etc].
+* App should support scaling each "process type" horizontal or vertical.
+* Avoid singleton processes, each process type should allow configurable concurrent threads 
 
-IX. Disposability
-* Maximize robustness with fast startup and graceful shutdown
+IX. Disposability - Maximize robustness with fast startup and graceful shutdown
 
-X. Dev/prod parity
-* Keep development, staging, and production as similar as possible
+X. Dev/prod parity - Keep development, staging, and production as similar as possible
 
-XI. Logs
-* Treat logs as event streams
+XI. Logs - Treat logs as event streams
 
-XII. Admin processes
-* Run admin/management tasks as one-off processes
+XII. Admin processes - Run admin/management tasks as one-off processes
