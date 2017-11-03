@@ -1,19 +1,14 @@
-
-
-* Service Registry
-* API gateway
-* Service Discovery
-* Messaging
-* Security
-* Monitoring
-* Central Logging
-
-* Code Repo
-* Dependencies
-* Build
-* Webserver
-
- First Header  | Second Header |
+|Service Type  | Tools List |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Service Registry  | Content Cell  |
+| API gateway  | Content Cell  |
+| Service Discovery |  |
+| Messaging | |
+| Security | | 
+| Monitoring | |
+| Central Logging | |
+| Code Repo | | 
+| Dependencies | |
+| Build | |
+| Webserver | | 
+
