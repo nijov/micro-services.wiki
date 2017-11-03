@@ -1,8 +1,8 @@
 |Service Type  | Tools List |
 | ------------- | ------------- |
-| Service Registry  | Content Cell  |
-| API gateway  | Content Cell  |
-| Service Discovery |  |
+| Service Registry  | etcd, Consul, Netflix Eureka, Zookeeper |
+| API gateway  | Netflix Hystrix, Kong, Apigee, CA API Gateway|
+| Circuit Breakers | |
 | Messaging | |
 | Security | | 
 | Monitoring | |
