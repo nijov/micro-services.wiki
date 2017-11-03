@@ -1,3 +1,6 @@
-Welcome to the micro-services wiki by Nijo
-nijov@Hotmail.com
+A site dedicated to Micro Service Architecture
+
+
+Author: Nijo Varghese
+Email:  nijov@Hotmail.com
 
