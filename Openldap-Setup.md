@@ -1,6 +1,7 @@
 https://www.howtoforge.com/linux_ldap_authentication
 
 Create a new pwd
+
 [root@vmname9999 ~]# slappasswd -h {md5}
 New password: abcd
 Re-enter new password: abcd
