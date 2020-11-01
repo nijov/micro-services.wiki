@@ -7,6 +7,7 @@ https://coreos.com/blog/developing-prometheus-alerts-for-etcd.html
 
 
 etcd metrics API Reference: https://etcd.io/docs/v3.4.0/metrics/
+
 slunk k8s metrics info: https://www.grafanacon.org/2019/presentations/Bob_Cotton_GrafanaCon_2019.pdf
 
 1) etcd is up and running- if etcd metrics end point is responding, etcd is running
