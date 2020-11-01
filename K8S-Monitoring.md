@@ -1,0 +1,1 @@
+https://www.outcoldsolutions.com/docs/monitoring-kubernetes/v5/prometheus/
